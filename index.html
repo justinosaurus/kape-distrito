@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kape Distrito — Specialty coffee & bakery in Zamboanga City, PH. Explore our handcrafted digital menu and order effortlessly via Messenger." />
+  <meta name="theme-color" content="#120D0A" />
+  <title>Kape Distrito — Specialty Coffee · Zamboanga City</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Animated Film-Grain Texture Overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Magnetic Custom Cursor (desktop pointer devices only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Floating Glass Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" data-cursor="TOP" aria-label="Kape Distrito home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16.25" stroke="currentColor" stroke-width="1.2" opacity="0.55" />
+            <path d="M18 8.5C13.6 10.7 11.4 14.3 11.4 18C11.4 21.7 13.6 25.3 18 27.5C22.4 25.3 24.6 21.7 24.6 18C24.6 14.3 22.4 10.7 18 8.5Z" stroke="currentColor" stroke-width="1.4" />
+            <path d="M18 9.2C15.8 12.2 15.8 15.2 18 18C20.2 20.8 20.2 23.8 18 26.8" stroke="#C87A4B" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Kape Distrito</strong>
+          <small>Zamboanga City</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#story" data-cursor="READ">Our Story</a>
+        <a href="#menu" data-cursor="EXPLORE">Menu</a>
+        <a href="#visit" data-cursor="VISIT">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-trigger magnetic-btn" id="cartTrigger" type="button" aria-label="Open order bag" aria-controls="cartDrawer" aria-expanded="false" data-cursor="BAG">
+          <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 8h12l1.2 11a2 2 0 0 1-2 2.2H6.8a2 2 0 0 1-2-2.2L6 8Z" />
+            <path d="M9 8V6a3 3 0 1 1 6 0v2" />
+          </svg>
+          <span class="cart-trigger-label">Order Bag</span>
+          <span class="cart-badge" id="cartCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO (ESPRESSO OBSIDIAN) ==================== -->
+    <section class="hero" id="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="glow glow-copper"></div>
+        <div class="glow glow-roast"></div>
+        <div class="hero-grid-lines"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow reveal-line">
+            <span class="line-inner">
+              <span class="status-dot" aria-hidden="true"></span>
+              6.9214° N, 122.0790° E · Tetuan, Zamboanga City
+            </span>
+          </p>
+
+          <h1 class="hero-title" aria-label="Roasted in small batches, poured with soul.">
+            <span class="split-line"><span class="line-inner">Roasted in</span></span>
+            <span class="split-line"><span class="line-inner"><em>small batches,</em></span></span>
+            <span class="split-line"><span class="line-inner">poured with soul.</span></span>
+          </h1>
+
+          <p class="hero-subtitle reveal-line">
+            <span class="line-inner">
+              Mindanao single-origin espresso, slow-steeped cold brews, and brown-butter viennoiserie — crafted to slow down the southern afternoon.
+            </span>
+          </p>
+
+          <div class="hero-cta-row reveal-line">
+            <div class="line-inner cta-flex">
+              <a href="#menu" class="btn btn-primary magnetic-btn" data-cursor="EXPLORE">
+                <span>Explore the Menu</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#story" class="btn btn-ghost magnetic-btn" data-cursor="STORY">
+                <span>Our Origin</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-meta reveal-line">
+            <div class="line-inner meta-grid">
+              <div>
+                <span class="meta-label">Open Daily</span>
+                <span class="meta-value">7:00 AM — 10:00 PM</span>
+              </div>
+              <div>
+                <span class="meta-label">Beans</span>
+                <span class="meta-value">Bukidnon &amp; Mt. Apo</span>
+              </div>
+              <div>
+                <span class="meta-label">Roast Profile</span>
+                <span class="meta-value">Medium-Dark Velvet</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Parallax Floating Coffee Centerpiece (Pure CSS + Inline SVG) -->
+        <div class="hero-visual" id="heroVisual" data-cursor="SCROLL">
+          <div class="hero-stage" id="heroStage">
+            <!-- Halo Rings -->
+            <div class="stage-ring ring-outer" aria-hidden="true"></div>
+            <div class="stage-ring ring-inner" aria-hidden="true"></div>
+
+            <!-- Main Architectural Cup Pedestal -->
+            <div class="cup-assembly">
+              <div class="steam-group" aria-hidden="true">
+                <svg viewBox="0 0 220 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="steam-path s1" d="M68 112C54 88 86 68 70 40C58 20 74 8 76 2" stroke="url(#steamGrad)" stroke-width="2.5" stroke-linecap="round" />
+                  <path class="steam-path s2" d="M110 116C94 86 128 60 110 34C98 16 116 6 114 0" stroke="url(#steamGrad)" stroke-width="3" stroke-linecap="round" />
+                  <path class="steam-path s3" d="M150 110C138 86 168 64 152 38C142 22 154 10 158 4" stroke="url(#steamGrad)" stroke-width="2.2" stroke-linecap="round" />
+                  <defs>
+                    <linearGradient id="steamGrad" x1="0" y1="115" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#E8B892" stop-opacity="0.62" />
+                      <stop offset="0.65" stop-color="#F7F2EA" stop-opacity="0.28" />
+                      <stop offset="1" stop-color="#F7F2EA" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+
+              <!-- Ceramic Specialty Cup SVG -->
+              <svg class="hero-cup-svg" viewBox="0 0 420 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Artisan espresso cup with copper rim and velvet rosetta crema">
+                <defs>
+                  <radialGradient id="saucerShadow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#060403" stop-opacity="0.88" />
+                    <stop offset="65%" stop-color="#060403" stop-opacity="0.4" />
+                    <stop offset="100%" stop-color="#060403" stop-opacity="0" />
+                  </radialGradient>
+                  <linearGradient id="saucerBody" x1="80" y1="270" x2="340" y2="330" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#2E2119" />
+                    <stop offset="42%" stop-color="#19120D" />
+                    <stop offset="100%" stop-color="#3E281B" />
+                  </linearGradient>
+                  <linearGradient id="cupShell" x1="92" y1="145" x2="328" y2="275" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#2B1F17" />
+                    <stop offset="28%" stop-color="#4A3223" />
+                    <stop offset="56%" stop-color="#1B130E" />
+                    <stop offset="86%" stop-color="#281B14" />
+                    <stop offset="100%" stop-color="#5C3B26" />
+                  </linearGradient>
+                  <linearGradient id="copperRim" x1="100" y1="120" x2="320" y2="170" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#8C4F2B" />
+                    <stop offset="30%" stop-color="#E7B388" />
+                    <stop offset="55%" stop-color="#C87A4B" />
+                    <stop offset="80%" stop-color="#F2CBA7" />
+                    <stop offset="100%" stop-color="#7B4323" />
+                  </linearGradient>
+                  <radialGradient id="espressoCrema" cx="46%" cy="44%" r="58%">
+                    <stop offset="0%" stop-color="#8C4D27" />
+                    <stop offset="40%" stop-color="#5A2F16" />
+                    <stop offset="78%" stop-color="#2B160B" />
+                    <stop offset="100%" stop-color="#180C06" />
+                  </radialGradient>
+                  <linearGradient id="handleGrad" x1="305" y1="168" x2="368" y2="250" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#E1AA7F" />
+                    <stop offset="50%" stop-color="#A86137" />
+                    <stop offset="100%" stop-color="#3E2517" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Floor Shadow -->
+                <ellipse cx="210" cy="336" rx="148" ry="28" fill="url(#saucerShadow)" />
+
+                <!-- Floating roasted beans around saucer -->
+                <g class="bean-float bean-a" transform="translate(64 282) rotate(-24)">
+                  <ellipse cx="0" cy="0" rx="13" ry="8.5" fill="#3B2316" stroke="#7A4C30" stroke-width="0.9" />
+                  <path d="M-11 0C-4 -3.5 4 3.5 11 0" stroke="#180E08" stroke-width="1.6" stroke-linecap="round" />
+                </g>
+                <g class="bean-float bean-b" transform="translate(342 308) rotate(32)">
+                  <ellipse cx="0" cy="0" rx="11.5" ry="7.8" fill="#462818" stroke="#9B623D" stroke-width="0.9" />
+                  <path d="M-9.5 0C-3 3 3 -3 9.5 0" stroke="#180E08" stroke-width="1.5" stroke-linecap="round" />
+                </g>
+
+                <!-- Saucer -->
+                <ellipse cx="210" cy="300" rx="134" ry="30" fill="url(#saucerBody)" stroke="#C87A4B" stroke-opacity="0.32" stroke-width="1.2" />
+                <ellipse cx="210" cy="296" rx="108" ry="21" fill="#120D0A" fill-opacity="0.55" />
+                <ellipse cx="210" cy="294" rx="74" ry="13" stroke="#E7B388" stroke-opacity="0.16" stroke-width="1" />
+
+                <!-- Handle -->
+                <path d="M308 175C348 172 365 204 352 232C340 256 311 262 287 257" stroke="url(#handleGrad)" stroke-width="16" stroke-linecap="round" fill="none" />
+                <path d="M308 175C348 172 365 204 352 232C340 256 311 262 287 257" stroke="#1A110C" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.6" />
+
+                <!-- Cup Body -->
+                <path d="M100 156H320C318 228 286 286 210 290C134 286 102 228 100 156Z" fill="url(#cupShell)" />
+                <!-- Vertical fluted ceramic ribs -->
+                <path d="M135 170C138 225 152 266 168 280" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5" />
+                <path d="M168 176C170 228 178 268 188 285" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+                <path d="M210 179V289" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1.2" />
+                <path d="M252 176C250 228 242 268 232 285" stroke="#E7B388" stroke-opacity="0.09" stroke-width="1.5" />
+                <path d="M285 170C282 225 268 266 252 280" stroke="#E7B388" stroke-opacity="0.14" stroke-width="1.5" />
+
+                <!-- Subtle copper emblem band on cup -->
+                <path d="M114 222C146 239 274 239 306 222" stroke="#C87A4B" stroke-opacity="0.45" stroke-width="1.2" />
+                <text x="210" y="256" text-anchor="middle" fill="#E8C2A0" fill-opacity="0.58" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="14" letter-spacing="1.4">Distrito</text>
+
+                <!-- Outer Rim -->
+                <ellipse cx="210" cy="156" rx="110" ry="30" fill="url(#copperRim)" />
+                <ellipse cx="210" cy="156" rx="102" ry="25" fill="#1C1009" />
+                <!-- Espresso Liquid Surface -->
+                <ellipse cx="210" cy="158" rx="98" ry="22.5" fill="url(#espressoCrema)" />
+
+                <!-- Stylized Latte Art Rosetta -->
+                <g opacity="0.9">
+                  <path d="M210 144C198 147 195 153 210 156C225 153 222 147 210 144Z" fill="#F2E2CF" fill-opacity="0.88" />
+                  <path d="M210 152C186 154 182 162 210 165C238 162 234 154 210 152Z" fill="#F2E2CF" fill-opacity="0.78" />
+                  <path d="M210 160C179 162 184 170 210 172C236 170 241 162 210 160Z" fill="#E7CCB1" fill-opacity="0.62" />
+                  <path d="M210 142L210 174" stroke="#8C4D27" stroke-width="1.8" stroke-linecap="round" />
+                  <circle cx="210" cy="141" r="3" fill="#F7F2EA" fill-opacity="0.9" />
+                </g>
+
+                <!-- Rim specular shine -->
+                <path d="M124 148C148 134 198 130 242 133" stroke="#FFF4E8" stroke-opacity="0.58" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+
+            <!-- Floating Glass Tasting Badges -->
+            <div class="floating-chip chip-origin">
+              <span class="chip-kicker">Single Origin</span>
+              <strong>Bukidnon Washed</strong>
+              <span class="chip-notes">Jackfruit · Almond · Cane</span>
+            </div>
+
+            <div class="floating-chip chip-temp">
+              <span class="chip-kicker">Extraction</span>
+              <strong>93.5°C · 1:2</strong>
+              <span class="chip-notes">Double Ristretto</span>
+            </div>
+
+            <div class="floating-chip chip-rating">
+              <span class="chip-stars" aria-hidden="true">★★★★★</span>
+              <strong>4.9 / 5</strong>
+              <span class="chip-notes">Zamboanga Local Favorite</span>
+            </div>
+          </div>
+
+          <a href="#marquee" class="scroll-cue" aria-label="Scroll down to discover" data-cursor="SCROLL">
+            <span class="scroll-cue-line"></span>
+            <span>Scroll to savor</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SCROLL-LINKED MARQUEE ==================== -->
+    <section class="marquee-band" id="marquee" aria-label="Kape Distrito values">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>FRESHLY ROASTED</span><i class="marquee-dot" aria-hidden="true"></i>
+          <span>SINGLE ORIGIN</span><i class="marquee-dot" aria-hidden="true"></i>
+          <span>HAND-POURED</span><i class="marquee-dot" aria-hidden="true"></i>
+          <span>ZAMBOANGA CITY</span><i class="marquee-dot" aria-hidden="true"></i>
+          <span>SMALL BATCH</span><i class="marquee-dot" aria-hidden="true"></i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>FRESHLY ROASTED</span><i class="marquee-dot"></i>
+          <span>SINGLE ORIGIN</span><i class="marquee-dot"></i>
+          <span>HAND-POURED</span><i class="marquee-dot"></i>
+          <span>ZAMBOANGA CITY</span><i class="marquee-dot"></i>
+          <span>SMALL BATCH</span><i class="marquee-dot"></i>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>FRESHLY ROASTED</span><i class="marquee-dot"></i>
+          <span>SINGLE ORIGIN</span><i class="marquee-dot"></i>
+          <span>HAND-POURED</span><i class="marquee-dot"></i>
+          <span>ZAMBOANGA CITY</span><i class="marquee-dot"></i>
+          <span>SMALL BATCH</span><i class="marquee-dot"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ORIGIN & CRAFT (WARM PARCHMENT) ==================== -->
+    <section class="story-section" id="story">
+      <div class="container">
+        <div class="story-header scroll-reveal">
+          <p class="eyebrow eyebrow-dark">Our Craft &amp; Terroir</p>
+          <h2 class="section-title-dark">
+            Rooted in Mindanao soil,<br />
+            <em>roasted for the warm coast.</em>
+          </h2>
+          <p class="story-lead">
+            Every cup at Kape Distrito begins at 1,400 meters above sea level in Bukidnon and Mt. Apo. We roast twice a week in small copper drums right here in Zamboanga City, balancing bright stone-fruit sweetness with velvety Sulu cacao depth.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card parallax-card" data-parallax="-0.08" data-cursor="READ">
+            <span class="pillar-index">01</span>
+            <h3>Direct Mindanao Farms</h3>
+            <p>Washed and honey-processed Arabica lots harvested by partner cooperatives, paid above fair-trade gate prices.</p>
+            <div class="pillar-meta">1,400 – 1,650 MASL</div>
+          </article>
+
+          <article class="pillar-card parallax-card" data-parallax="0.06" data-cursor="READ">
+            <span class="pillar-index">02</span>
+            <h3>Slow-Steeped Precision</h3>
+            <p>Our signature cold brew rests for 18 hours in filtered chilled water, delivering crisp caramel clarity with zero bitterness.</p>
+            <div class="pillar-meta">18-Hour Immersion</div>
+          </article>
+
+          <article class="pillar-card parallax-card" data-parallax="-0.05" data-cursor="READ">
+            <span class="pillar-index">03</span>
+            <h3>Baked Every Dawn</h3>
+            <p>Small-tray ensaymadas, laminated cardamom buns, and dark-crusted Basque cheesecake pulled warm before doors open.</p>
+            <div class="pillar-meta">5:30 AM Oven Pull</div>
+          </article>
+        </div>
+
+        <!-- Subtle Editorial Roast Curve Graphic -->
+        <div class="roast-ribbon scroll-reveal">
+          <div class="roast-stat">
+            <span class="roast-num">18h</span>
+            <span class="roast-lbl">Cold Brew Steep</span>
+          </div>
+          <div class="roast-curve-wrap" aria-hidden="true">
+            <svg viewBox="0 0 480 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 54C72 52 108 18 168 24C228 30 270 50 330 34C390 18 424 10 476 14" stroke="#C87A4B" stroke-width="2" stroke-linecap="round" />
+              <path d="M4 54C72 52 108 18 168 24C228 30 270 50 330 34C390 18 424 10 476 14" stroke="#120D0A" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 5" transform="translate(0 8)" />
+              <circle cx="168" cy="24" r="4.5" fill="#120D0A" stroke="#C87A4B" stroke-width="2" />
+              <circle cx="330" cy="34" r="4.5" fill="#120D0A" stroke="#C87A4B" stroke-width="2" />
+              <text x="168" y="13" text-anchor="middle" fill="#6F5645" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="600">FIRST CRACK</text>
+              <text x="330" y="55" text-anchor="middle" fill="#6F5645" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="600">SWEET DROP</text>
+            </svg>
+          </div>
+          <div class="roast-stat">
+            <span class="roast-num">₱85–295</span>
+            <span class="roast-lbl">Honest Craft Pricing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DIGITAL MENU (ESPRESSO OBSIDIAN) ==================== -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-head scroll-reveal">
+          <div>
+            <p class="eyebrow">The Digital Menu</p>
+            <h2 class="section-title">
+              Curated pours &amp; <em>warm bakes.</em>
+            </h2>
+          </div>
+          <p class="menu-head-note">
+            Tap any card to inspect tasting notes, or click <strong>Add</strong> to build your Messenger order. Prices in Philippine pesos (₱).
+          </p>
+        </div>
+
+        <!-- Controls: Sliding Category Pills + Live Search -->
+        <div class="menu-controls scroll-reveal">
+          <div class="category-bar" id="categoryBar" role="tablist" aria-label="Menu categories">
+            <span class="category-indicator" id="categoryIndicator" aria-hidden="true"></span>
+            <button class="cat-pill active" type="button" role="tab" aria-selected="true" data-category="All" data-cursor="FILTER">All</button>
+            <button class="cat-pill" type="button" role="tab" aria-selected="false" data-category="Iced Coffee" data-cursor="FILTER">Iced Coffee</button>
+            <button class="cat-pill" type="button" role="tab" aria-selected="false" data-category="Hot Espresso" data-cursor="FILTER">Hot Espresso</button>
+            <button class="cat-pill" type="button" role="tab" aria-selected="false" data-category="Pastries" data-cursor="FILTER">Pastries</button>
+            <button class="cat-pill" type="button" role="tab" aria-selected="false" data-category="Bundles" data-cursor="FILTER">Bundles</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="9" cy="9" r="6" />
+              <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round" />
+            </svg>
+            <input
+              type="search"
+              id="menuSearch"
+              class="menu-search"
+              placeholder="Search Spanish latte, ube, cheesecake..."
+              autocomplete="off"
+              aria-label="Search menu items"
+              data-cursor="SEARCH"
+            />
+            <button type="button" class="search-clear" id="searchClear" aria-label="Clear search" hidden>&times;</button>
+          </div>
+        </div>
+
+        <div class="menu-meta-bar">
+          <span id="resultsCount">Showing 12 crafted items</span>
+          <span class="menu-hint">Hover cards for tilt · Click for tasting profile</span>
+        </div>
+
+        <!-- Dynamic Menu Grid -->
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="menu-empty" id="menuEmpty" hidden>
+          <p class="empty-title">No pours matched your search.</p>
+          <p class="empty-sub">Try searching for <em>espresso</em>, <em>sea salt</em>, <em>ensaymada</em>, or reset your filter.</p>
+          <button type="button" class="btn btn-ghost" id="resetFiltersBtn" data-cursor="RESET">Show Full Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VISIT & ORDERING FLOW (WARM PARCHMENT) ==================== -->
+    <section class="visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-copy scroll-reveal">
+          <p class="eyebrow eyebrow-dark">Find Us in Zamboanga</p>
+          <h2 class="section-title-dark">
+            Order ahead, skip the line, <em>stay awhile.</em>
+          </h2>
+          <p class="visit-desc">
+            Build your bag right here, copy the pre-formatted message in one tap, and send it straight to our Messenger inbox. Your cup hits the bar the moment you confirm.
+          </p>
+
+          <ol class="order-steps">
+            <li>
+              <span class="step-num">1</span>
+              <div>
+                <strong>Curate your bag</strong>
+                <p>Mix iced signatures, single-origin hot espresso, and fresh bakes.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div>
+                <strong>Copy for Messenger</strong>
+                <p>One click generates a clean itemized receipt with pickup or delivery details.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div>
+                <strong>Enjoy warm or chilled</strong>
+                <p>Pick up at Don Alfaro St., Tetuan, or request a local rider across the city.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="visit-details">
+            <div>
+              <span class="detail-label">Address</span>
+              <strong>Don Alfaro St., Tetuan<br />Zamboanga City, 7000</strong>
+            </div>
+            <div>
+              <span class="detail-label">Hours</span>
+              <strong>Mon – Sun<br />7:00 AM – 10:00 PM</strong>
+            </div>
+            <div>
+              <span class="detail-label">Messenger</span>
+              <strong>@kapedistrito.zbc<br />(Demo Experience)</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stylized Architectural Location Card (Zero External Images) -->
+        <div class="location-card parallax-card" data-parallax="-0.06" data-cursor="VISIT">
+          <div class="map-canvas" aria-hidden="true">
+            <div class="map-roads">
+              <span class="road r-h1"></span>
+              <span class="road r-h2"></span>
+              <span class="road r-v1"></span>
+              <span class="road r-v2"></span>
+              <span class="road r-diag"></span>
+            </div>
+            <div class="map-blocks">
+              <span class="block b1"></span>
+              <span class="block b2"></span>
+              <span class="block b3"></span>
+              <span class="block b4"></span>
+            </div>
+            <div class="map-coast"></div>
+            <div class="map-pin">
+              <span class="pin-pulse"></span>
+              <span class="pin-core"></span>
+            </div>
+            <div class="map-label lbl-1">Tetuan District</div>
+            <div class="map-label lbl-2">Don Alfaro St.</div>
+            <div class="map-label lbl-3">Basilan Strait</div>
+          </div>
+          <div class="location-card-footer">
+            <div>
+              <span class="loc-kicker">House Roastery &amp; Bar</span>
+              <strong>Kape Distrito — Flagship</strong>
+            </div>
+            <span class="loc-status"><i aria-hidden="true"></i>Brewing Fresh</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (ESPRESSO OBSIDIAN) ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-wordmark">Kape Distrito</span>
+        <p>Specialty Coffee &amp; Morning Bakehouse · Zamboanga City, Philippines</p>
+      </div>
+      <div class="footer-links">
+        <a href="#story" data-cursor="READ">Story</a>
+        <a href="#menu" data-cursor="EXPLORE">Menu</a>
+        <a href="#visit" data-cursor="VISIT">Visit</a>
+      </div>
+      <div class="footer-credit">
+        <span>Frontend Demo by <strong>sudo init</strong></span>
+        <span class="footer-copy">© 2026 Kape Distrito (Fictional Concept)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Cart Pill (Bottom-Right when scrolling or items added) -->
+  <button class="floating-cart magnetic-btn" id="floatingCart" type="button" aria-label="Open order bag" data-cursor="BAG">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 8h12l1.2 11a2 2 0 0 1-2 2.2H6.8a2 2 0 0 1-2-2.2L6 8Z" />
+      <path d="M9 8V6a3 3 0 1 1 6 0v2" />
+    </svg>
+    <span class="fc-text">
+      <span id="floatingCartCount">0</span> items
+    </span>
+    <span class="fc-total" id="floatingCartTotal">₱0</span>
+  </button>
+
+  <!-- ==================== PRODUCT QUICK-VIEW MODAL ==================== -->
+  <div class="modal-backdrop" id="itemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-surface" id="modalSurface">
+      <button class="icon-close modal-close" id="modalClose" type="button" aria-label="Close item details" data-cursor="CLOSE">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15" /></svg>
+      </button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ==================== GLASSMORPHIC CART DRAWER ==================== -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="drawer-kicker">Your Selection</p>
+        <h2 id="cartTitle">Order Bag</h2>
+      </div>
+      <button class="icon-close" id="cartClose" type="button" aria-label="Close order bag" data-cursor="CLOSE">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15" /></svg>
+      </button>
+    </div>
+
+    <div class="drawer-order-type" role="radiogroup" aria-label="Order fulfillment">
+      <button type="button" class="mode-pill active" data-mode="Pickup" aria-pressed="true" data-cursor="SELECT">Pickup</button>
+      <button type="button" class="mode-pill" data-mode="Dine-in" aria-pressed="false" data-cursor="SELECT">Dine-in</button>
+      <button type="button" class="mode-pill" data-mode="Delivery" aria-pressed="false" data-cursor="SELECT">Delivery</button>
+    </div>
+
+    <div class="drawer-body" id="cartItems"></div>
+
+    <div class="drawer-footer">
+      <div class="drawer-note-field">
+        <label for="orderNote">Customer name or special note</label>
+        <input type="text" id="orderNote" placeholder="e.g. Marco · Less sweet, oat milk" maxlength="100" />
+      </div>
+
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <div class="odometer-price" id="cartSubtotalOdometer" aria-live="polite">
+          <span class="peso-sign">₱</span>
+          <span class="odometer-digits" id="odometerDigits"></span>
+        </div>
+      </div>
+      <p class="summary-hint" id="clearCartRow">
+        <span>Pay on pickup or via GCash upon confirmation.</span>
+        <button type="button" class="text-btn" id="clearCartBtn" data-cursor="CLEAR">Clear bag</button>
+      </p>
+
+      <button type="button" class="btn-messenger magnetic-btn" id="copyMessengerBtn" data-cursor="COPY">
+        <span class="btn-m-content default-state">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="11" height="11" rx="2.2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span>Copy Order for Messenger</span>
+        </span>
+        <span class="btn-m-content success-state" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+          <span>Copied for Messenger</span>
+        </span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
